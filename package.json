@@ -4,7 +4,7 @@
   "description": "This is burak project backend",
   "main": "src/server.ts",
   "scripts": {
-    "start": "ts-node src/server.ts",
+    "start": "ts-node practice.ts",
     "start:dev": "nodemon --exec ts-node src/server.ts",
     "build": "tsc",
     "train": "nodemon train.js",
@@ -13,6 +13,7 @@
   "author": "Rafael",
   "license": "ISC",
   "dependencies": {
+    "dotenv": "^16.0.0",
     "moment": "^2.29.4"
   },
   "devDependencies": {
