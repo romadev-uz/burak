@@ -10,12 +10,12 @@ stringni qaytarsin.
 MASALAN: reverseSentence("we like coding!") return "ew ekil !gnidoc";
 */
 
-function reverseSentence(text) {
+function reverseSentence(text: string) {
   let reversed = [];
-  for (str of text.split(" ")) {
+  for (let str of text.split(" ")) {
     reversed.push(str.split("").reverse());
   }
-  return reversed.join(" ").replaceAll(",", "");
+  return reversed.join(" ").replace(/\,/g, "");
 }
 
 console.log(reverseSentence("we like coding!")); // ew ekil !gnidoc
