@@ -20,8 +20,7 @@ function getSquareNumbers(arr: number[]) {
   };
 
   for (const num of arr) {
-    const result: NumberTypes = { number: num, square: num * num };
-    newArr.push(result);
+    newArr.push({ number: num, square: num * num });
   }
 
   return newArr;
