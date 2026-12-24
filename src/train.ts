@@ -10,6 +10,17 @@ bir hil oqiladigan soz ekanligini aniqlab boolean qiymat qaytarsin.
 MASALAN: palindromCheck("dad") return true;  palindromCheck("son") return false;
 */
 
+function palindromCheck(str: string) {
+  return str.toLowerCase() === str.toLowerCase().split("").reverse().join("")
+    ? true
+    : false;
+}
+
+console.log(palindromCheck("dad"));
+console.log(palindromCheck("son"));
+console.log(palindromCheck("mom"));
+console.log(palindromCheck("Moom"));
+
 // Task N done
 
 //
