@@ -1,5 +1,23 @@
 console.log("Welcome to MITASK\n");
 
+// Task N
+
+/*
+Shunday function yozing, u string qabul qilsin
+va string palindrom yani togri oqilganda ham, orqasidan oqilganda ham
+bir hil oqiladigan soz ekanligini aniqlab boolean qiymat qaytarsin.
+
+MASALAN: palindromCheck("dad") return true;  palindromCheck("son") return false;
+*/
+
+// Task N done
+
+//
+//
+//
+//
+//
+
 // Task M
 
 /*
@@ -11,23 +29,27 @@ object hosil qilib, hosil bolgan objectlarni array ichida qaytarsin.
 MASALAN: getSquareNumbers([1, 2, 3]) return [{number: 1, square: 1}, {number: 2, square: 4}, {number: 3, square: 9}];
 */
 
-function getSquareNumbers(arr: number[]) {
-  const newArr: object[] = [];
+// function getSquareNumbers(arr: number[]) {
+//   const newArr: object[] = [];
 
-  type NumberTypes = {
-    number: number;
-    square: number;
-  };
+//   type NumberTypes = {
+//     number: number;
+//     square: number;
+//   };
 
-  for (const num of arr) {
-    newArr.push({ number: num, square: num * num });
-  }
+//   for (const num of arr) {
+//     newArr.push({ number: num, square: num * num });
+//   }
 
-  return newArr;
-}
+//   return newArr;
+// }
 
-console.log(getSquareNumbers([1, 2, 3]));
+// console.log(getSquareNumbers([1, 2, 3]));
 
+// Task M done
+
+//
+//
 //
 //
 //
