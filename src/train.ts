@@ -1,5 +1,47 @@
 console.log("Welcome to MITASK\n");
 
+// Task O
+
+/*
+Shunday function yozing va u har xil 
+qiymatlardan iborat array qabul qilsin.
+
+Va array ichidagi sonlar yig'indisini hisoblab
+chiqgan javobni qaytarsin.
+
+MASALAN: calculateSumOfNumbers([10, "10", {son: 10}, true, 35]); return 45
+
+Yuqoridagi misolda array tarkibida faqatgina 
+ikkita yagona son mavjud bular 10 hamda 35
+
+Qolganlari nested bo'lib yoki type'lari number emas.
+*/
+
+// Task O done
+
+//
+//
+//
+//
+//
+
+/* Project Standarts:
+  - Logging Standarts
+  - Naming Standarts
+        function, method, variable => CAMEL    
+        class => PASCAL                   
+        folder => KEBAB          
+        css => SNAKE                          
+  - Error handling
+    
+*/
+
+//
+//
+//
+//
+//
+
 // Task N
 
 /*
@@ -10,16 +52,16 @@ bir hil oqiladigan soz ekanligini aniqlab boolean qiymat qaytarsin.
 MASALAN: palindromCheck("dad") return true;  palindromCheck("son") return false;
 */
 
-function palindromCheck(str: string) {
-  return str.toLowerCase() === str.toLowerCase().split("").reverse().join("")
-    ? true
-    : false;
-}
+// function palindromCheck(str: string) {
+//   return str.toLowerCase() === str.toLowerCase().split("").reverse().join("")
+//     ? true
+//     : false;
+// }
 
-console.log(palindromCheck("dad"));
-console.log(palindromCheck("son"));
-console.log(palindromCheck("mom"));
-console.log(palindromCheck("Moom"));
+// console.log(palindromCheck("dad"));
+// console.log(palindromCheck("son"));
+// console.log(palindromCheck("mom"));
+// console.log(palindromCheck("Moom"));
 
 // Task N done
 
