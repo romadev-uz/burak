@@ -17,6 +17,15 @@ ikkita yagona son mavjud bular 10 hamda 35
 Qolganlari nested bo'lib yoki type'lari number emas.
 */
 
+function calculateSumOfNumbers(arr: any[]) {
+  return arr.reduce((sum: number, value: number) => {
+    return typeof value === "number" ? sum + value : sum;
+  }, 0);
+}
+
+console.log(calculateSumOfNumbers([10, "10", { son: 10 }, true, 35]));
+console.log(calculateSumOfNumbers([10, "10", [34764], { son: 10 }, true, 3]));
+
 // Task O done
 
 //
