@@ -1,8 +1,6 @@
 import mongoose, { Schema } from "mongoose";
 import { MemberStatus, MemberType } from "../libs/enums/member.enum";
 
-// Schema first & Code first
-
 const memberSchema = new Schema(
   {
     membertype: {
@@ -31,7 +29,7 @@ const memberSchema = new Schema(
 
     memberPassword: {
       type: String,
-      select: true,
+      select: false,
       required: true,
     },
 
