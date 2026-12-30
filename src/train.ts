@@ -1,5 +1,44 @@
 console.log("Welcome to MITASK\n");
 
+// Task P
+
+/*
+Parametr sifatida yagona object qabul qiladigan function yozing.
+Qabul qilingan objectni nested array sifatida convert qilib qaytarsin
+
+MASALAN: objectToArray( {a: 10, b: 20}) return [['a', 10], ['b', 20]]
+*/
+
+function objectToArray(obj: object) {
+  const arr: any = [];
+  for (const [key, value] of Object.entries(obj)) {
+    arr.push([key, value]);
+  }
+  return arr;
+}
+
+console.log(objectToArray({ a: 10, b: 20 }));
+
+/*
+Qisqacha yangi method haqida:
+Object.entries() objectdagi har bir key va value juftligi uchun 
+avtomatik ravishda alohida array yaratadi va ularni bitta umumiy array ichiga joylaydi.
+
+UMUMAN OLGANDA FUNCTIONNI SHUNDAY QISQARTIRSA BO'LADI:
+
+function objectToArray(obj: object) {
+  return Object.entries(obj);
+}
+*/
+
+// Task P done
+
+//
+//
+//
+//
+//
+
 // Task O
 
 /*
@@ -17,15 +56,15 @@ ikkita yagona son mavjud bular 10 hamda 35
 Qolganlari nested bo'lib yoki type'lari number emas.
 */
 
-function calculateSumOfNumbers(arr: any[]) {
-  return arr.reduce((value, num) => {
-    return typeof num === "number" ? value + num : value;
-  }, 0);
-}
+// function calculateSumOfNumbers(arr: any[]) {
+//   return arr.reduce((value, num) => {
+//     return typeof num === "number" ? value + num : value;
+//   }, 0);
+// }
 
-console.log(calculateSumOfNumbers([10, "10", { son: 10 }, true, 35]));
-console.log(calculateSumOfNumbers(["7", 10, "10", { son: 10 }, true, 35]));
-console.log(calculateSumOfNumbers([10, "10", [34764], { son: 10 }, true, 3]));
+// console.log(calculateSumOfNumbers([10, "10", { son: 10 }, true, 35]));
+// console.log(calculateSumOfNumbers(["7", 10, "10", { son: 10 }, true, 35]));
+// console.log(calculateSumOfNumbers([10, "10", [34764], { son: 10 }, true, 3]));
 
 // Task O done
 
