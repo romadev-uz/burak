@@ -1,5 +1,46 @@
 console.log("Welcome to MITASK\n");
 
+// Task Q
+
+/*
+Shunday function yozing, u 2 ta parametrga ega bo'lib
+birinchisi object, ikkinchisi string bo'lsin.
+Agar qabul qilinayotgan ikkinchi string, 
+objectning biror bir propertysiga mos kelsa, 'true', 
+aks holda mos kelmasa 'false' qaytarsin.
+
+MASALAN: hasProperty({ name: "BMW", model: "M3" }, "model"); return true;
+Ushbu misolda, 'model' string, objectning propertysiga mos kelganligi uchun 'true' natijani qaytarmoqda
+*/
+
+function hasProperty(obj: object, str: string) {
+  for (let key in obj) {
+    if (key === str) return true;
+  }
+  return false;
+}
+
+console.log(hasProperty({ name: "BMW", model: "M3" }, "model"));
+
+/* in operator haqida
+
+in — bu JavaScript va TypeScriptda object ichida ma'lum key mavjudligini tekshiradigan operator
+
+masalani shunchaki 1ta return bilan yechsa bo'ladi:
+     return str in obj 
+     
+   bu xolatda str qiymatni obj objecti keylaridan qidirib 
+   bir xil mosligini tekshirib true yoki false qiymat qaytaradi
+*/
+
+// Task Q done
+
+//
+//
+//
+//
+//
+
 // Task P
 
 /*
@@ -9,15 +50,11 @@ Qabul qilingan objectni nested array sifatida convert qilib qaytarsin
 MASALAN: objectToArray( {a: 10, b: 20}) return [['a', 10], ['b', 20]]
 */
 
-function objectToArray(obj: object) {
-  const arr: any = [];
-  for (const [key, value] of Object.entries(obj)) {
-    arr.push([key, value]);
-  }
-  return arr;
-}
+// function objectToArray(obj: object) {
+//   return Object.entries(obj);
+// }
 
-console.log(objectToArray({ a: 10, b: 20 }));
+// console.log(objectToArray({ a: 10, b: 20 }));
 
 /*
 Qisqacha yangi method haqida:
